@@ -5,14 +5,14 @@ mongo client project , jdbc client project or micro client or your implementatio
 
 ## [FrameWork](http://devops01.icico.net.ir/nicico/cost-framework/wikis/home)
 
-![Crud](images/framework-diagram.jpg "Crud Diagram")
+[[images/framework-diagram.jpg | "Crud Diagram"]]
 
 
 ### Structure
 
 this project create default crud and used mapstruct library for casting object to another object
 
-![Crud](/images/crud.jpg "Crud Diagram")
+[[/images/crud.jpg | "Crud Diagram"]]
 - [BaseController](BaseController)
 - [GeneralService](GeneralService)
 - [GeneralMapper](GeneralMapper)
