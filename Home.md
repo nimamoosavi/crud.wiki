@@ -3,7 +3,7 @@ this project is a small modular and expandable library that allows you to elimin
 The library works with Java 8+, cost framework 1.0.1+ and repository implementation such as
 mongo client project , jdbc client project or micro client or your implementation
 
-## [FrameWork](http://devops01.icico.net.ir/nicico/cost-framework/wikis/home)
+## [FrameWork](https://github.com/nimamoosavi/core/wiki)
 
 [[images/framework-diagram.jpg | "Crud Diagram"]]
 
