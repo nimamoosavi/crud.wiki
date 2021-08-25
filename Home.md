@@ -1,4 +1,4 @@
-this project is a small modular and expandable library that allows you to eliminate the writing of boilerplate code for CRUD operations in the development of Spring applications that work with databases and microservices. It implements a full set of base operations to Create, Read, Update and Delete your entities. Currently, it works with JPA databases in Jdbc project and MongoDB project and micro client project but you can expand it to work with other databases.
+this project is a small modular and expandable library that allows you to eliminate the writing of boilerplate code for CRUD operations in the development of Spring applications that work with databases and microservices. It implements a full set of base operations to Create, Read, Update and Delete your entities. Currently, it works with JPA databases in Jdbc project and MongoDB project and micro client project, but you can expand it to work with other databases.
 ### Requirements
 The library works with Java 8+, ladder Core 1.0.1+ and repository implementation such as
 mongo client project , jdbc client project or micro client or your implementation
@@ -69,6 +69,22 @@ this project create default crud and used mapstruct library for casting object t
         </plugins>
     </build>
 ~~~
+
+
+# implementation
+
+this project that need to connect to another microservice and the repository layer implement in some other project
+- [jdbc-client Project](https://github.com/nimamoosavi/jdbc-client)
+
+> this implementation use for connect to relational Database
+
+
+- [mongo-client Project](https://github.com/nimamoosavi/mongo-client)
+
+> this implementation use for connect to mongoDb service
+
+
+and this list updated in the future
 
 # Sample Project
 this project used Crud Project And Jdbc Project And Core And ...
